@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - TUTOO Teacher Assistant</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: #f8f9fa; color: #333; line-height: 1.7;
+        }
+        .container {
+            max-width: 800px; margin: 0 auto; padding: 40px 24px;
+        }
+        h1 {
+            font-size: 28px; color: #1a1d2e; margin-bottom: 8px;
+        }
+        .subtitle {
+            font-size: 14px; color: #666; margin-bottom: 32px;
+        }
+        h2 {
+            font-size: 20px; color: #1a1d2e; margin-top: 32px; margin-bottom: 12px;
+            border-bottom: 2px solid #36b49f; padding-bottom: 6px;
+        }
+        p, li {
+            font-size: 15px; margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 24px; margin-bottom: 16px;
+        }
+        li { margin-bottom: 6px; }
+        .highlight {
+            background: #e8f5f1; border-left: 4px solid #36b49f;
+            padding: 12px 16px; border-radius: 4px; margin: 16px 0;
+        }
+        .highlight p { margin-bottom: 0; }
+        strong { color: #1a1d2e; }
+        a { color: #36b49f; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        footer {
+            margin-top: 48px; padding-top: 24px;
+            border-top: 1px solid #ddd; font-size: 13px; color: #888;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">TUTOO Teacher Assistant Chrome Extension &mdash; Last updated: March 26, 2025</p>
+
+        <h2>1. Introduction</h2>
+        <p>TUTOO Teacher Assistant ("the Extension") is an AI-powered Chrome extension designed to help online language teachers generate lesson plans, definitions, grammar explanations, tests, and other teaching materials. This privacy policy explains what data the Extension collects, how it is used, and how it is protected.</p>
+
+        <h2>2. Data We Collect</h2>
+        <p>The Extension collects and processes the following data:</p>
+
+        <p><strong>Authentication Information</strong></p>
+        <ul>
+            <li>Email address (used for account registration and login)</li>
+            <li>API key (generated upon registration, used to authenticate requests)</li>
+        </ul>
+
+        <p><strong>User-Provided Teaching Content</strong></p>
+        <ul>
+            <li>Text you type into the Extension's input box (sent to our AI service to generate teaching materials)</li>
+            <li>Settings you configure: teaching subject, student age, student level, class duration, class size, teacher country, student country</li>
+            <li>Custom action button names and prompts you create</li>
+            <li>Subject-to-button assignments</li>
+        </ul>
+
+        <h2>3. Data We Do NOT Collect</h2>
+        <div class="highlight">
+            <p>The Extension does <strong>not</strong> collect, read, or access:</p>
+        </div>
+        <ul>
+            <li>Web browsing history or the content of any webpage you visit</li>
+            <li>Personally identifiable information beyond your email address</li>
+            <li>Financial or payment information (PayPal processes payments directly; we never see your card details)</li>
+            <li>Health information</li>
+            <li>Location or GPS data</li>
+            <li>Keystroke logging, mouse tracking, or any form of user activity monitoring</li>
+            <li>Cookies or data from the host webpage</li>
+        </ul>
+
+        <h2>4. How We Use Your Data</h2>
+        <ul>
+            <li><strong>Authentication:</strong> Your email and API key are used solely to verify your identity and manage your credit balance.</li>
+            <li><strong>AI Processing:</strong> Text you submit is sent via HTTPS to our secure server, which forwards it to OpenAI's API to generate teaching content. Your text is not stored permanently on our servers.</li>
+            <li><strong>Settings:</strong> Your preferences (teaching subject, student info, etc.) are stored locally in your browser's localStorage and on our server to personalize AI responses. They are never shared with third parties.</li>
+            <li><strong>Credit Balance:</strong> We track your credit usage to bill for AI requests. Credit balances are shared across TUTOO extensions (e.g., TUTOO Teacher Assistant and TUTOO Lingo).</li>
+        </ul>
+
+        <h2>5. Data Storage</h2>
+        <ul>
+            <li><strong>Local Storage:</strong> Settings, login credentials, and UI preferences are stored in your browser's localStorage. You can clear this data at any time by removing the Extension or clearing your browser data.</li>
+            <li><strong>Server Storage:</strong> Your account information (email, hashed password, API key, credit balance) and custom teaching configurations are stored on Cloudflare Workers KV, a secure cloud storage service.</li>
+            <li><strong>No Permanent Message Storage:</strong> The text you type and the AI responses are not permanently stored on our servers. They are processed in real-time and discarded after delivery.</li>
+        </ul>
+
+        <h2>6. Third-Party Services</h2>
+        <p>The Extension uses the following third-party services:</p>
+        <ul>
+            <li><strong>OpenAI API:</strong> To generate AI-powered teaching content. Your input text is sent to OpenAI for processing. OpenAI's privacy policy applies: <a href="https://openai.com/privacy" target="_blank">https://openai.com/privacy</a></li>
+            <li><strong>PayPal:</strong> For credit top-up payments. PayPal's privacy policy applies: <a href="https://www.paypal.com/privacy" target="_blank">https://www.paypal.com/privacy</a></li>
+            <li><strong>Cloudflare:</strong> For server hosting and data storage. Cloudflare's privacy policy applies: <a href="https://www.cloudflare.com/privacy" target="_blank">https://www.cloudflare.com/privacy</a></li>
+        </ul>
+
+        <h2>7. Host Permission</h2>
+        <p>The Extension requests access to all URLs (<code>&lt;all_urls&gt;</code>) in its content_scripts. This is required because teachers use various online platforms (Zoom, Google Meet, AmazingTalker, Preply, etc.) and need the teaching assistant panel available on any webpage. The Extension <strong>does not read, modify, or collect any data from the host page</strong> &mdash; it only injects its own self-contained floating UI panel.</p>
+
+        <h2>8. Data Security</h2>
+        <ul>
+            <li>All communication between the Extension and our server is encrypted using HTTPS.</li>
+            <li>Passwords are hashed before storage; we never store plaintext passwords.</li>
+            <li>API keys are unique per user and can be regenerated if compromised.</li>
+        </ul>
+
+        <h2>9. Your Rights</h2>
+        <p>You have the right to:</p>
+        <ul>
+            <li><strong>Access:</strong> View your stored data by checking your Extension settings and account information.</li>
+            <li><strong>Delete:</strong> Remove all locally stored data by uninstalling the Extension. To delete your server-side account, contact us.</li>
+            <li><strong>Opt out:</strong> Stop using the Extension at any time by disabling or removing it from Chrome.</li>
+        </ul>
+
+        <h2>10. Changes to This Policy</h2>
+        <p>We may update this privacy policy from time to time. Any changes will be reflected on this page with an updated "Last updated" date. Continued use of the Extension after changes constitutes acceptance of the updated policy.</p>
+
+        <h2>11. Contact Us</h2>
+        <p>If you have any questions about this privacy policy or your data, please contact us:</p>
+        <ul>
+            <li>Telegram: <a href="https://t.me/tutooplus" target="_blank">t.me/tutooplus</a></li>
+            <li>WhatsApp: <a href="https://wa.me/+905353233769" target="_blank">wa.me/+905353233769</a></li>
+        </ul>
+
+        <footer>
+            <p>&copy; 2025 TUTOO. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
